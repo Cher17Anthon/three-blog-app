@@ -1,25 +1,127 @@
-.post-title-input,
-.post-text-input {
-    display: block;
+* {
     box-sizing: border-box;
-    margin-bottom: 20px;
-    width: 300px;
+    font-family: Arial, sans-serif;
 }
 
-.new-post-btn {
-    box-sizing: border-box;
-    width: 300px;
-    height: 30px;
+body {
+    margin: 0;
+    padding: 20px;
+    background: #F5F7FA;
 }
 
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* ✅ Основная сетка */
 .row {
     display: flex;
-    gap: 30px;
+    gap: 40px;
+    justify-content: center;
+    flex-wrap: wrap;
 }
 
+/* ✅ Колонки */
+.col {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 320px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.col h2 {
+    margin-bottom: 15px;
+}
+
+/* ✅ Поля ввода */
+.post-title-input,
+.post-text-input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.post-text-input {
+    height: 120px;
+    resize: none;
+}
+
+/* ✅ Кнопка */
+.new-post-btn {
+    width: 100%;
+    height: 40px;
+    background: #0094FF;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.new-post-btn:hover {
+    background: #0077cc;
+}
+
+/* ✅ Ошибки */
 .error {
     margin-top: 10px;
     color: red;
+    font-size: 13px;
+}
+
+/* ✅ Лента */
+.posts {
+    margin-top: 10px;
+}
+
+/* ✅ Карточка поста */
+.post {
+    background: #F1F4F8;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.post__date {
+    font-size: 12px;
+    color: #888;
+    margin-bottom: 5px;
+}
+
+.post__title {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.post__text {
     font-size: 14px;
+    line-height: 1.4;
+}
+
+/* ✅ АДАПТИВ ПОД ТЕЛЕФОН */
+@media (max-width: 768px) {
+    .row {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .col {
+        max-width: 100%;
+    }
+}
+
+
+.post__title,
+.post__text {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    word-break: break-word;
 }
 

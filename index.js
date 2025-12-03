@@ -8,6 +8,12 @@ const errorNode = document.querySelector('.js-error');
 
 newPostBtnNode.addEventListener('click', function () {
     const postFromUser = getPostFromUser();
+    //проверка на пустой пост
+    if (postFromUser.title.trim() === '' || postFromUser.text.trim() === '') {
+        errorNode.innerText = 'Заголовок и текст не могут быть пустыми';
+        return;
+    }
+
 
     // очищаем старую ошибку
     errorNode.innerText = '';
